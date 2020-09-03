@@ -1,6 +1,6 @@
 ### Overview
 * [Home]()
-* [Code of Conduct]()
+* [Code of Conduct](https://github.com/HeartUoA/HeaRT/wiki/Code-of-Conduct)
 * [Licensing]()
 
 *** 
