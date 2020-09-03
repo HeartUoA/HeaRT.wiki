@@ -13,7 +13,7 @@ However, development is not the only way to contribute to this project. Listed a
 ### Conventions & Guidelines:
 [Coding Conventions](https://github.com/HeartUoA/HeaRT/wiki/Coding-Conventions)
 
-[GitHub Conventions](https://github.com/HeartUoA/HeaRT/wiki/GitHub-Conventions)
+[Jira Conventions](https://github.com/HeartUoA/HeaRT/wiki/Jira-Conventions)
 
 [Git Workflow](https://github.com/HeartUoA/HeaRT/wiki/Git-Workflow)
 
