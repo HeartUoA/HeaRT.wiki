@@ -16,14 +16,14 @@
    git pull origin master
    ```
 
-#### 3. For every new issue, branch off from master and create a new branch. The branch should follow the **[Branch Naming Conventions](https://github.com/HeartUoA/HeaRT/wiki/Git-Workflow/_edit#branch-naming-conventions)** as listed below. Branch off master with the following command: 
+#### 3. For every new issue, branch off from master and create a new branch. The branch should follow the **[Branch Naming Conventions](https://github.com/HeartUoA/HeaRT/wiki/Git-Workflow#branch-naming-conventions)** as listed below. Branch off master with the following command: 
 
    ```bash
    # For example: 
    git checkout -b {git-issue-id}-{feature-desc}
    ```
 
-#### 4. Make changes to the feature branch on the local clone, and commit when needed and with well descriptive messages - refer to **[Commit Messages](https://github.com/HeartUoA/HeaRT/wiki/Git-Workflow/_edit#commit-messages)** below.
+#### 4. Make changes to the feature branch on the local clone, and commit when needed and with well descriptive messages - refer to **[Commit Messages](https://github.com/HeartUoA/HeaRT/wiki/Git-Workflow#commit-messages)** below.
 
 #### 5. Test your changes by running all the tests.
 
