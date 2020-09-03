@@ -1,7 +1,7 @@
 ### Overview
 * [Home](https://github.com/HeartUoA/HeaRT/wiki)
 * [Code of Conduct](https://github.com/HeartUoA/HeaRT/wiki/Code-of-Conduct)
-* [Licensing]()
+* [Licensing](https://github.com/HeartUoA/HeaRT/wiki/Licensing)
 
 *** 
 
