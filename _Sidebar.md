@@ -8,7 +8,7 @@
 ### Contribution
 * [Getting Started]()
 * [Coding Conventions]()
-* [GitHub Conventions]()
+* [Jira Conventions]()
 * [Git Workflow]()
 * [Development Environment]()
 
