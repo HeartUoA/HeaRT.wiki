@@ -1,5 +1,6 @@
 ### Overview
 * [Home](https://github.com/HeartUoA/HeaRT/wiki)
+* [How to play]()
 * [Code of Conduct](https://github.com/HeartUoA/HeaRT/wiki/Code-of-Conduct)
 * [Licensing](https://github.com/HeartUoA/HeaRT/wiki/Licensing)
 
