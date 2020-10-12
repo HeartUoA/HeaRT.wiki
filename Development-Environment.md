@@ -1,5 +1,3 @@
-## Developer Instructions
-
 To use the in-built commit helper, please ensure to install commitizen globally by running
 `npm install commitizen -g`
 You will then be able to add commit messages using `git cz`
