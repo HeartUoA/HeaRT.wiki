@@ -1,10 +1,4 @@
-## Welcome to HeaRT game! 
-
-The HeaRT tool, Hearing and Realising Teaching-voice, is a card game that gives you an image and a language to voice your inner thoughts on why you teach the way you do. Use it to plan, prioritise, and share the next steps in your course design; to work with your teaching team; include in your teaching portfolio, or provide a snapshot and action plan for future review.
-
-Note: this page will be updated along with any functionality that will be added in the future.
-
-### How to play the HeaRT
+# How to play the HeaRT
 
 
 1. Press **Play** and fill in your course details. This should be the course that you would like to evaluate! 📜   
