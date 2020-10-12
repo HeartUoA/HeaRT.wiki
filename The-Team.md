@@ -1,8 +1,16 @@
-# The Team behind the digital version of the HeaRT game
+# The Team
 
 - **Team Number:** `5`
 
 - **Team Name:** `Agile Monkeys`
+
+
+
+<div align="center">
+<img src="https://i.imgur.com/iVjIjX0.png " height="500" >
+</div>
+
+
 
 - **Members:**
 
