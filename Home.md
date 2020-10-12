@@ -1,6 +1,7 @@
 # Welcome to HeaRT!
 
-<img src="https://i.imgur.com/poA5iPv.png " height="250" align="left">
+<img src="https://i.imgur.com/poA5iPv.png " height="250" align="center">
+
 
 What drives your teaching? Want to lift the hood on your assumptions and values about learning in your courses?
 
