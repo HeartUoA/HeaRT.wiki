@@ -3,7 +3,6 @@
 * [How to Play](https://github.com/HeartUoA/HeaRT/wiki/How-to-play-the-HeaRT-game)
 * [Code of Conduct](https://github.com/HeartUoA/HeaRT/wiki/Code-of-Conduct)
 * [Licensing](https://github.com/HeartUoA/HeaRT/wiki/Licensing)
-* [The Team](https://github.com/HeartUoA/HeaRT/wiki/The-Team)
 
 *** 
 
@@ -39,6 +38,6 @@
 
 ***
 
-### Management
+### Project Management
 * [Meeting Minutes]()
-* [Team & Contributions]()
+* [Team & Contributions](https://github.com/HeartUoA/HeaRT/wiki/The-Team)
