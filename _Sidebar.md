@@ -16,7 +16,7 @@
 ***
 
 ### Scope
-* [MVP & Future Work]()
+* [MVP & Future Work](https://github.com/HeartUoA/HeaRT/wiki/MVP-&-Future-Work)
 
 ***
 
