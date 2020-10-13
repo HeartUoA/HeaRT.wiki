@@ -21,7 +21,8 @@
 ***
 
 ### Prototyping
-* [High-Fidelity Designs](https://github.com/HeartUoA/HeaRT/wiki/High-Fidelity-Designs)
+* [Low Fidelity Designs](https://github.com/HeartUoA/HeaRT/wiki/Low-Fidelity-Designs)
+* [High Fidelity Designs](https://github.com/HeartUoA/HeaRT/wiki/High-Fidelity-Designs)
 
 ***
 
