@@ -31,8 +31,8 @@
 * [Database]()
 * [APIs]()
 #### Front End Architecture
-* [Components]()
-* [Routing & State Management]()
+* [Components](https://github.com/HeartUoA/HeaRT/wiki/Pages-&-Components)
+* [Routing & State Management](https://github.com/HeartUoA/HeaRT/wiki/Routing-&-State-Management)
 #### Testing Architecture
 * [Test Plan]()
 
