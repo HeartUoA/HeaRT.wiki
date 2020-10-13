@@ -14,13 +14,13 @@
 
 - **Members:**
 
-|  Name  | GitHub  | UPI  |
+|  Name  | GitHub  | UPI  | Roles |
 | ------------ | ------------ | ------------ |
-| Daria Derecha | dder725  | dder725 |
-| Eric Pedrido  | EricPedrido  | eped596 |
-| Gargi Bansal  |  gargi-bansal |  gban550 |
-| Lucy Chen  |  lucycy98 | lche982 |
-| Michelle Tan | michellemtan  |  mtan264 |
-| Mitchell Faulconbridge | mitchfaulcon| mfau584 |
-| Preet Patel | PreetPatel | ppat504 |
+| Daria Derecha | dder725  | dder725 | Front-end Developer |
+| Eric Pedrido  | EricPedrido  | eped596 | UI/UX Designer and Front-end Developer |
+| Gargi Bansal  |  gargi-bansal |  gban550 | UI/UX Designer and Front-end Developer |
+| Lucy Chen  |  lucycy98 | lche982 | Front-end and Back-end Developer |
+| Michelle Tan | michellemtan  |  mtan264 | Scrum Master and Front-end Developer |
+| Mitchell Faulconbridge | mitchfaulcon| mfau584 | Front-end Developer |
+| Preet Patel | PreetPatel | ppat504 | System Architecture and Back-end Developer |
 | Ting-Kai Chen | TCHE614 | tche614 |
