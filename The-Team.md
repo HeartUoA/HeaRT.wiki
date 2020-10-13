@@ -12,7 +12,7 @@
 
 
 
-- **Members:**
+# Team Members
 
 |  Name  | GitHub  | UPI  | Roles |
 | ------------ | ------------ | ------------ |------------ |
