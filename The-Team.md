@@ -23,4 +23,4 @@
 | Michelle Tan | michellemtan  |  mtan264 | Scrum Master and Front-end Developer |
 | Mitchell Faulconbridge | mitchfaulcon| mfau584 | Front-end Developer |
 | Preet Patel | PreetPatel | ppat504 | System Architecture and Back-end Developer |
-| Ting-Kai Chen | TCHE614 | tche614 |
+| Ting-Kai Chen | TCHE614 | tche614 | Front-end Developer |
