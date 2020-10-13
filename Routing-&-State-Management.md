@@ -1,0 +1,1 @@
+TODO: Talk about how routing and state management works. (Gargi)
