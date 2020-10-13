@@ -1,6 +1,6 @@
 # Agile Development Process
 
-The team followed a Scrumban agile development methodology with 1-week long sprints as we were collaborating with our Product Owner, Dr Claire Donald, and were aware that the requirements of our project may change as we received feedback from her. The purpose of this was to ensure that a fully functional MVP could be delivered by the deadline of Thursday 15 October 2020. 
+The team followed a Scrumban agile development methodology with 1-week long sprints as we were collaborating with our Product Owner, Dr. Claire Donald, and were aware that the requirements of our project may change as we received feedback from her. The purpose of this was to ensure that a fully functional MVP could be delivered by the deadline of Thursday 15 October 2020. 
 
 The team used Jira to create and manage tickets, user stories and our product backlog. After implementing a feature, a pull request must be created to merge the new feature or bug-fix into the development branch. Pull requests are set to require at least two reviewers' approval before it can be merged; this increases the chances of obtaining quality code and others are well-informed on incoming changes.
 
