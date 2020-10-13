@@ -39,6 +39,6 @@
 ***
 
 ### Project Management
-* [Team & Contributions](https://github.com/HeartUoA/HeaRT/wiki/The-Team)
+* [Team & Roles](https://github.com/HeartUoA/HeaRT/wiki/The-Team)
 * [Task Breakdown](https://github.com/HeartUoA/HeaRT/wiki/Task-Breakdown)
 * [Meeting Minutes]()
