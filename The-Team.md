@@ -15,7 +15,7 @@
 - **Members:**
 
 |  Name  | GitHub  | UPI  | Roles |
-| ------------ | ------------ | ------------ |
+| ------------ | ------------ | ------------ |------------ |
 | Daria Derecha | dder725  | dder725 | Front-end Developer |
 | Eric Pedrido  | EricPedrido  | eped596 | UI/UX Designer and Front-end Developer |
 | Gargi Bansal  |  gargi-bansal |  gban550 | UI/UX Designer and Front-end Developer |
