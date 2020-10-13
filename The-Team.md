@@ -1,5 +1,3 @@
-# The Team
-
 - **Team Number:** `5`
 
 - **Team Name:** `Agile Monkeys`
