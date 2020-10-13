@@ -39,7 +39,7 @@
 ***
 
 ### Project Management
-* [Agile Development Process](https://github.com/HeartUoA/HeaRT/wiki/Agile-Development)
+* [Agile Development Process](https://github.com/HeartUoA/HeaRT/wiki/Agile-Development-Process)
 * [Team & Roles](https://github.com/HeartUoA/HeaRT/wiki/The-Team)
 * [Task Breakdown](https://github.com/HeartUoA/HeaRT/wiki/Task-Breakdown)
 * [Meeting Minutes](https://github.com/HeartUoA/HeaRT/wiki/Meeting-Minutes)
