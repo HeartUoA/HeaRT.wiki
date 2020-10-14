@@ -45,7 +45,7 @@ The user can preview all their responses and make changes if necessary. (The use
 
 #### Replay
 The user can play the game again for the same course or return to the Dashboard.
-<img width="2048" alt="Replay" src="https://user-images.githubusercontent.com/42624632/95931817-a5e92c00-0e26-11eb-8243-32c5236733af.png">
+<img width="2048" alt="Replay" src="https://user-images.githubusercontent.com/42624632/95946209-937fea00-0e48-11eb-90d4-348076276a6c.png">
 
 #### Compare Charts
 The user can select up to 3 charts for the same course on the Charts Dashboard and compare their responses over time.
