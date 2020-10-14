@@ -24,7 +24,12 @@ Upon confirmation of the lo-fi designs, we then moved onto making hi-fi designs 
 ![Preview](https://user-images.githubusercontent.com/43208889/95938520-89ed8680-0e36-11eb-8527-1bea1aafaae4.png)
 #### Replay
 ![Replay](https://user-images.githubusercontent.com/43208889/95938602-b0132680-0e36-11eb-83a0-d7671e0b0b89.png)
-#### Compare Charts (??)
+#### Compare Charts
+##### Compare All
+![Compare All](https://user-images.githubusercontent.com/43208889/95940809-c5d71a80-0e3b-11eb-8bf7-1e1d46dd2fbd.png)
+
+##### Select Dimension
+![Select](https://user-images.githubusercontent.com/43208889/95940888-f15a0500-0e3b-11eb-8a85-085540f89d9c.png)
 
 #### Print Cards
 ![Print Cards 2](https://user-images.githubusercontent.com/48304096/95929404-6881a000-0e20-11eb-91df-11b0a78c28d5.png)
