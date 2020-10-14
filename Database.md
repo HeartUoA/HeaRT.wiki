@@ -28,7 +28,7 @@ Represents a University course that charts can be created for and is associated 
 |  `createdAt` | y  | Date of creation of the course |
 
 ### Charts
-Represents a single game for a course.
+Represents a single game for a course.   
 ![image](https://user-images.githubusercontent.com/42598015/95950166-9383e800-0e50-11eb-9548-e4fff681713e.png)
 
 | Name | System generated?  | Description  |
@@ -41,11 +41,11 @@ Represents a single game for a course.
 
 
 ### Dimensions
-Represents a pair of cards in a game.
+Represents a pair of cards in a game.   
 ![image](https://user-images.githubusercontent.com/42598015/95950335-cfb74880-0e50-11eb-968f-3f9c1173771d.png)
 | Name | System generated?  | Description  |
 |---|---|---|
-|  `score` |  n | User's selected score on the dimension slider|
+|  `score` |  n | User's selected position on the dimension slider|
 |  `leftCardDefaultSliderPosition` | y  | Default position of the left card |
 |  `rightCardDefaultSliderPosition` | y  |  Default position of the right card |
 |  `definition` | y  | The title of the dimension  |
@@ -54,4 +54,5 @@ Represents a pair of cards in a game.
 |  `rightCardStatement` | y  | Statement on the right card |
 |  `marks` | y  | Additional marks on the dimension bar of the form: `n: "text of the mark"}`, where **n** is the position on the slider (0-100)|
 |  `chartID` | y  | The chart that this dimension is a part of |
+|  `note` | n  | User's explanation of their choice on this dimension |
 
