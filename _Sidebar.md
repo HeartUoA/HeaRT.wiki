@@ -27,6 +27,7 @@
 ***
 
 ### Architecture
+* [Technology Stack](https://github.com/HeartUoA/HeaRT/wiki/Technology-Stack)
 #### Front End Architecture
 * [Pages & Components](https://github.com/HeartUoA/HeaRT/wiki/Pages-&-Components)
 * [Routing & State Management](https://github.com/HeartUoA/HeaRT/wiki/Routing-&-State-Management)
