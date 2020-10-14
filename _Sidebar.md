@@ -35,7 +35,7 @@
 * [Components](https://github.com/HeartUoA/HeaRT/wiki/Pages-&-Components)
 * [Routing & State Management](https://github.com/HeartUoA/HeaRT/wiki/Routing-&-State-Management)
 #### Testing Architecture
-* [Test Plan](https://github.com/HeartUoA/HeaRT/wiki/Test-Plan)
+* [Testing](https://github.com/HeartUoA/HeaRT/wiki/Testing)
 
 ***
 
