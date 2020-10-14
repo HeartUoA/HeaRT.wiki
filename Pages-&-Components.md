@@ -62,3 +62,4 @@
 <img width="1031" alt="Print Full Dimension" src="https://user-images.githubusercontent.com/42624632/95934022-573e9080-0e2c-11eb-8fd1-6dd1f994094f.png">
 
 #### Dimension Comparator
+<img width="1298" alt="Screen Shot 2020-10-14 at 4 33 45 PM" src="https://user-images.githubusercontent.com/42624632/95940551-1ac66100-0e3b-11eb-9a72-4eb0c0b6889d.png">
