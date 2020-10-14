@@ -30,10 +30,13 @@ The user can explain the reason they are playing the game here. This information
 
 #### Display Cards
 This page contains the main gameplay of the HeaRT game. Users can select statements which correspond with their course the most and justify their reasoning for their stance.
+
 ##### Select Card
+The user must select one of two statements.
 <img width="2048" alt="Display Cards - Card" src="https://user-images.githubusercontent.com/42624632/95931446-ab924200-0e25-11eb-973b-3561437a7235.png">
 
 ##### Select Stance & Describe Reason
+The card chosen indicates which end of the spectrum the course lies on. The user can adjust this position and provide an explanation for their stance.
 <img width="2048" alt="Display Cards - Stance" src="https://user-images.githubusercontent.com/42624632/95931501-ca90d400-0e25-11eb-8e92-7b7b8f74b727.png">
 
 #### Preview
@@ -41,6 +44,7 @@ The user can preview all their responses and make changes if necessary. (The use
 <img width="2048" alt="Preview" src="https://user-images.githubusercontent.com/42624632/95945400-e193ee00-0e46-11eb-96a1-efeecb566719.png">
 
 #### Replay
+The user can play the game again for the same course or return to the Dashboard.
 <img width="2048" alt="Replay" src="https://user-images.githubusercontent.com/42624632/95931817-a5e92c00-0e26-11eb-8243-32c5236733af.png">
 
 #### Compare Charts
@@ -54,25 +58,31 @@ On this page, the use can print the cards to play the game in-person.
 ## Components
 
 #### Header
+The user can directly return to the Dashboard/Homepage by clicking on the Logo or logout of their account.
 <img width="2048" alt="Header" src="https://user-images.githubusercontent.com/42624632/95932954-a931e700-0e29-11eb-8fde-db222103e77f.png">
 
 #### Instructions
+This component allows the user to view the instructions on how to play the HeaRT game.
 <img width="2048" alt="Instructions" src="https://user-images.githubusercontent.com/42624632/95933050-eeeeaf80-0e29-11eb-95cd-a28c613bb0fa.png">
 
 #### Course
 <img width="491" alt="Course" src="https://user-images.githubusercontent.com/42624632/95933136-370dd200-0e2a-11eb-81ee-415736d90807.png">
 
 #### Chart
+This component allows you to access a chart, print cards for the chart and compare it against other charts. An incomplete tag is shown if the game has not been completed by the user, as the game stores any progress made in the chart.
 <img width="980" alt="Charts" src="https://user-images.githubusercontent.com/42624632/95933128-2d846a00-0e2a-11eb-8de5-ee63c8e215d0.png">
 
 #### Dimension
+This component is used in the Display Cards and Preview pages to allow the user to adjust their stance and reasoning.
 <img width="2048" alt="Dimension" src="https://user-images.githubusercontent.com/42624632/95933178-691f3400-0e2a-11eb-9649-e173e8ba2002.png">
 
 #### Preview Dimension
 This component is a combination of the Dimension component and the components on the Display Cards page, as on the Preview page, the user can click on a dimension to view it individually.
 
 #### Print Full Dimension
+This component is used in the Print Cards page to display the cards for each dimension.
 <img width="1031" alt="Print Full Dimension" src="https://user-images.githubusercontent.com/42624632/95934022-573e9080-0e2c-11eb-8fd1-6dd1f994094f.png">
 
 #### Dimension Comparator
+This component is used to compare a dimension between the charts selected to be compared.
 <img width="1298" alt="Screen Shot 2020-10-14 at 4 33 45 PM" src="https://user-images.githubusercontent.com/42624632/95940551-1ac66100-0e3b-11eb-9a72-4eb0c0b6889d.png">
