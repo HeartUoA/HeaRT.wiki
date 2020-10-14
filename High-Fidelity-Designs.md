@@ -24,3 +24,5 @@ Upon confirmation of the lo-fi designs, we then moved onto making hi-fi designs 
 
 #### Compare Charts (??)
 
+#### Print Cards (??)
+
