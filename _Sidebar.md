@@ -28,9 +28,9 @@
 
 ### Architecture
 #### Back End Architecture
-* [High-Level Architecture]()
-* [Database]()
-* [APIs]()
+* [High-Level Architecture](https://github.com/HeartUoA/HeaRT/wiki/High-Level-Architecture)
+* [Database](https://github.com/HeartUoA/HeaRT/wiki/Database)
+* [APIs](https://github.com/HeartUoA/HeaRT/wiki/APIs)
 #### Front End Architecture
 * [Components](https://github.com/HeartUoA/HeaRT/wiki/Pages-&-Components)
 * [Routing & State Management](https://github.com/HeartUoA/HeaRT/wiki/Routing-&-State-Management)
