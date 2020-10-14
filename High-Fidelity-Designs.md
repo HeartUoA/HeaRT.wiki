@@ -7,7 +7,7 @@ Upon confirmation of the lo-fi designs, we then moved onto making hi-fi designs 
 #### Login
 ![Login](https://user-images.githubusercontent.com/43208889/95936657-9a036700-0e32-11eb-9b14-26c1569a0e5a.png)
 #### Create Account
-
+![Create Account](https://user-images.githubusercontent.com/43208889/95939096-d5546480-0e37-11eb-8fab-8a0ceb44c8f1.png)
 #### Dashboard
 ##### Courses
 ![Course Dashboard](https://user-images.githubusercontent.com/43208889/95938270-0469d680-0e36-11eb-97ad-424c8624736e.png)
