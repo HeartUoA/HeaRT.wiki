@@ -52,7 +52,7 @@ The user can select up to 3 charts for the same course on the Charts Dashboard a
 <img width="2048" alt="Compare Charts" src="https://user-images.githubusercontent.com/42624632/95945562-3b94b380-0e47-11eb-9861-45ac514277a3.png">
 
 #### Print Cards
-On this page, the use can print the cards to play the game in-person.
+On this page, the user can print the cards to play the game in-person.
 <img width="2048" alt="Print Cards" src="https://user-images.githubusercontent.com/42624632/95932900-899abe80-0e29-11eb-8fe8-61d73000ece5.png">
 
 ## Components
