@@ -1,6 +1,5 @@
-TODO: Talk about how routing and state management works. (Michelle)
-
 ## Routing & Navigation
+Routing in HeaRT was created through the use of React Router, a routing library built on top of React. HeaRT is a multi-page web app, which allows the users to navigate to the different parts of the web application using URLs.
 
 ## State Management
 State management for HeaRT is handled through React Hooks, as opposed to React's class components and Redux. There were several reasons for this decision. The first being that we did not want to have to install any more dependencies than we needed to. For example, there were too few cases where a "global state" was required that justified the use of Redux and that we believe that Redux was unnecessarily complicated for our purposes. In the few instances where a "global state" was required, the same, if not more efficient solution could be provided through React Hooks and Contexts, which utilises another advantage of Hooks, the ability to reuse stateful logic between components.
