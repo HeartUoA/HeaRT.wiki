@@ -69,7 +69,7 @@ This component allows the user to view the instructions on how to play the HeaRT
 <img width="491" alt="Course" src="https://user-images.githubusercontent.com/42624632/95933136-370dd200-0e2a-11eb-81ee-415736d90807.png">
 
 #### Chart
-This component allows you to access a chart, print cards for the chart and compare it against other charts. An incomplete tag is shown if the game has not been completed by the user, as the game stores any progress made in the chart.
+This component allows you to access a chart, print cards for the chart and compare it against other charts. An incomplete tag is shown if the game has not been completed by the user, as the game stores any progress made in the chart. Comparing is disabled for incomplete charts.
 <img width="980" alt="Charts" src="https://user-images.githubusercontent.com/42624632/95933128-2d846a00-0e2a-11eb-8de5-ee63c8e215d0.png">
 
 #### Dimension
