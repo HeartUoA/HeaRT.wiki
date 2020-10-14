@@ -58,7 +58,7 @@
 
 #### Preview Dimension
 
-#### Print Dimension
-
+#### Print Full Dimension
+<img width="1031" alt="Print Full Dimension" src="https://user-images.githubusercontent.com/42624632/95934022-573e9080-0e2c-11eb-8fd1-6dd1f994094f.png">
 
 #### Dimension Comparator
