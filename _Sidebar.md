@@ -27,13 +27,13 @@
 ***
 
 ### Architecture
+#### Front End Architecture
+* [Pages & Components](https://github.com/HeartUoA/HeaRT/wiki/Pages-&-Components)
+* [Routing & State Management](https://github.com/HeartUoA/HeaRT/wiki/Routing-&-State-Management)
 #### Back End Architecture
 * [High-Level Architecture](https://github.com/HeartUoA/HeaRT/wiki/High-Level-Architecture)
 * [Database](https://github.com/HeartUoA/HeaRT/wiki/Database)
 * [APIs](https://github.com/HeartUoA/HeaRT/wiki/APIs)
-#### Front End Architecture
-* [Pages & Components](https://github.com/HeartUoA/HeaRT/wiki/Pages-&-Components)
-* [Routing & State Management](https://github.com/HeartUoA/HeaRT/wiki/Routing-&-State-Management)
 #### Testing Architecture
 * [Testing](https://github.com/HeartUoA/HeaRT/wiki/Testing)
 
