@@ -16,8 +16,9 @@ Represents a single user of the tool.
 |  `passwordHash` | y  | User's hashed password (used for authentication) |
 
 ### Courses
-Represents a University course that charts can be created for and is associated with a user. In the current implementation, courses can only be associated with one user.
-![image](https://user-images.githubusercontent.com/42598015/95949586-7569b800-0e4f-11eb-8343-2986103a48a3.png)
+Represents a University course that charts can be created for and is associated with a user. In the current implementation, courses can only be associated with one user.   
+![image](https://user-images.githubusercontent.com/42598015/95950893-da261200-0e51-11eb-8938-153f4bdad1b4.png)
+
 | Name | System generated?  | Description  |
 |---|---|---|
 |  `name` |  n |  Course name |
