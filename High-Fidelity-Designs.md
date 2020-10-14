@@ -24,5 +24,7 @@ Upon confirmation of the lo-fi designs, we then moved onto making hi-fi designs 
 
 #### Compare Charts (??)
 
-#### Print Cards (??)
+#### Print Cards
+![Print Cards 2](https://user-images.githubusercontent.com/48304096/95929404-6881a000-0e20-11eb-91df-11b0a78c28d5.png)
+
 
