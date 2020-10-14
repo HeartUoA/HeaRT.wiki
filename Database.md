@@ -1,4 +1,3 @@
-TODO: Complete this page. (Daria will do)
 Current implementation of the HeaRT tool comprises 4 collections: charts, dimensions, users, and courses.   
 Database models were created with the help of the `mongoose` library.
 
