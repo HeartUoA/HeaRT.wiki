@@ -6,7 +6,7 @@ Testing code is an integral part of any application suite and with HeaRT, that c
 
 The following areas were covered with enough decency within the time scope afforded to us:
 
-## 1. Functionality testing
+## 1. Functionality Testing
 This process involved testing all links to the web application in order to ensure that the business logic of HeaRT was performed as intended. To do this, the team checked outbound links, internal links, forms validation and cookie testing to ensure that the flow was maintained throughout every pull request. Our team had a principle to not break main and every PR added to the main branch was expected to be feature complete (or at most, not half baked). 
 
 ## 2. API Testing
