@@ -1,5 +1,3 @@
-TODO: Explain the pages/components we have. (Gargi)
-
 ## Pages
 #### Homepage
 #### Create Account
