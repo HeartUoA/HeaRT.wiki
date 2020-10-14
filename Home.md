@@ -1,7 +1,7 @@
 # Welcome to HeaRT!
 
 <div align="center">
-<img src="https://i.imgur.com/poA5iPv.png " height="250" >
+<img src="https://user-images.githubusercontent.com/43208889/95945362-c88b3d00-0e46-11eb-86c7-a188a13c1bad.jpg" height="250" >
 </div>
 
 
