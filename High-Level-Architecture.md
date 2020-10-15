@@ -1,5 +1,7 @@
 # Software Architecture
 
+![Architecture Diagram](https://user-images.githubusercontent.com/42624632/96067374-1c089400-0ef6-11eb-8c44-db06b609412c.png)
+
 The Architecture of HeaRT can be broken down into 3 main parts. 
 
 ### 1. Front-end 
